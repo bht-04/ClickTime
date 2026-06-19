@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+    <title>ClickTime | Bùi Hải Trọng</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.png" type="image/png">
+</head>
+<body>
+
+<div class="stars" id="stars"></div>
+
+<div class="app-container">
+    <!-- Navbar -->
+    <div class="glass-nav">
+        <div class="brand">
+            <div class="brand-icon">
+                <i class="fas fa-bolt"></i>
+            </div>
+            <div class="brand-text">
+                <h1>ClickTime</h1>
+                <p>Bùi Hải Trọng</p>
+            </div>
+        </div>
+        <div class="stats-group">
+            <div class="stat-chip"><i class="fas fa-microchip"></i> <span id="cpuLoad">0%</span></div>
+            <div class="stat-chip"><i class="fas fa-shield-alt"></i> <span>ENCRYPTED</span></div>
+        </div>
+    </div>
+
+    <!-- Password Card -->
+    <div class="password-card" id="passwordCard">
+        <div class="password-left">
+            <i class="fas fa-key"></i>
+            <span class="password-label">MÃ TRUY CẬP</span>
+        </div>
+        <div class="password-value" id="passwordDisplay">••••••</div>
+        <div class="password-hint">
+            <i class="fas fa-mouse-pointer"></i> Click | Ctrl+K
+        </div>
+    </div>
+
+    <!-- Downloads Grid -->
+    <div class="downloads-grid">
+        <div class="download-card">
+            <div class="card-icon"><i class="fas fa-robot"></i></div>
+            <h3>OCR ENGINE</h3>
+            <div class="card-details">
+                <div><i class="fas fa-database"></i> ~32MB | BHT-AES-512</div>
+                <div><i class="fas fa-folder"></i> D:\Tool\tesseract.exe</div>
+            </div>
+            <button class="btn-download" data-id="1FuORzsc4x8ePMKtt3QGIpN3iKwEkvpvn" data-name="Tool.zip">
+                <i class="fas fa-download"></i> Tải xuống
+            </button>
+        </div>
+
+        <div class="download-card">
+            <div class="card-icon"><i class="fas fa-eye"></i></div>
+            <h3>ClickTime</h3>
+            <div class="card-details">
+                <div><i class="fas fa-brain"></i> ~83MB | DeepScan v4.0</div>
+                <div><i class="fas fa-window-maximize"></i> Đa cửa sổ</div>
+            </div>
+            <button class="btn-download" data-id="1OQ8qcsQ9tGgr9S5nXUJxNCkWQ-K2AOxC" data-name="OCR_AI_PRO.bin">
+                <i class="fas fa-download"></i> Tải xuống
+            </button>
+        </div>
+
+        <div class="download-card">
+            <div class="card-icon"><i class="fas fa-file-code"></i></div>
+            <h3>Tài liệu</h3>
+            <div class="card-details">
+                <div><i class="fas fa-book"></i> ~50KB | API Reference</div>
+                <div><i class="fas fa-code-branch"></i> Phiên bản v2.2</div>
+            </div>
+            <button class="btn-download" data-id="1R1_N8xJfYkLSZeyaWu8XohBHJHSmLtga" data-name="CYBER_OS_PRO.iso">
+                <i class="fas fa-download"></i> Tải xuống
+            </button>
+        </div>
+    </div>
+
+    <!-- Profile -->
+    <div class="profile-wrapper">
+        <div class="profile-flex">
+            <div class="avatar">
+                <i class="fas fa-user-astronaut"></i>
+            </div>
+            <div class="author-info">
+                <h4>BÙI HẢI TRỌNG</h4>
+                <p><i class="fas fa-terminal"></i> Software Engineer</p>
+            </div>
+        </div>
+
+        <div class="contact-row">
+            <div class="contact-chip"><i class="fas fa-phone-alt"></i> +84 973 112 480</div>
+            <div class="contact-chip"><i class="fas fa-envelope"></i> buihaitrong.dev@gmail.com</div>
+            <div class="contact-chip"><i class="fas fa-user-secret"></i> ClickTime</div>
+        </div>
+
+        <div class="social-row">
+            <a href="https://www.facebook.com/tibi99" target="_blank" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://zalo.me/84973112480" target="_blank" class="social-link"><i class="fas fa-comments"></i></a>
+            <a href="https://www.instagram.com/_bht904_" target="_blank" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="https://github.com/bht-04" target="_blank" class="social-link"><i class="fab fa-github"></i></a>
+        </div>
+    </div>
+</div>
+
+<iframe id="downloadFrame" style="display: none;"></iframe>
+<script src="script.js"></script>
+</body>
+</html>
